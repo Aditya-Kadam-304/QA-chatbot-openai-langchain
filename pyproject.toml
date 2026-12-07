@@ -1,0 +1,27 @@
+[project]
+name = "1-qa-chatbot"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+authors = [
+    { name = "Aditya Kadam", email = "kadam.aaditya.16@gmail.com" }
+]
+requires-python = ">=3.10"
+dependencies = [
+    "langchain>=1.4.10",
+    "langchain-community>=0.4.2",
+    "langchain-core>=1.7.7",
+    "langchain-openai>=1.7.4",
+    "python-dotenv>=1.2.4",
+    "streamlit>=1.65.0",
+]
+
+[project.scripts]
+1-qa-chatbot = "_1_qa_chatbot:main"
+
+[tool.uv.build-backend]
+module-name = "_1_qa_chatbot"
+
+[build-system]
+requires = ["uv_build>=0.13.13,<0.14.0"]
+build-backend = "uv_build"
